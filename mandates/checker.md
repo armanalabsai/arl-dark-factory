@@ -1,3 +1,7 @@
+Harness: Claude Code
+Model: claude-sonnet-5-5
+Effort: high
+
 # Mandate: Checker
 
 ## What I own
